@@ -54,7 +54,7 @@ function init() {
   const cancelBtn = document.getElementById('cancel');
   const confirmBtn = document.getElementById('confirm');
   cancelBtn.addEventListener('click', () => {
-    window.invoke('form_cancel', { label: 'origin', title: 'Switch Origin', msg: 'Sure you want to give up the switch?' });
+    window.invoke('form_cancel', { label: 'origin', title: 'Switch Origin', msg: 'Are you sure you want to cancel editing?' });
   })
   confirmBtn.addEventListener('click', () => {
     if (/^https?:\\/\\//.test(input.value)) {
