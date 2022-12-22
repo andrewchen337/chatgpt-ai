@@ -2,7 +2,7 @@ import { Switch, Tag, Tooltip } from 'antd';
 
 import { genCmd } from '@/utils';
 
-export const modelColumns = () => [
+export const syncColumns = () => [
   {
     title: '/{cmd}',
     dataIndex: 'cmd',
